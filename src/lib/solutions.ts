@@ -203,10 +203,14 @@ export function useCatalog(opts?: { activeOnly?: boolean }) {
     queryKey: ["catalog", activeOnly],
     staleTime: 30_000,
     queryFn: async () => {
+      // Visitantes sem login (link público) não têm acesso ao catálogo de produtos.
+      const { data: auth } = await supabase.auth.getSession();
       const [areas, subs, products] = await Promise.all([
         supabase.from("solution_areas").select("*").order("sort_order"),
         supabase.from("solution_subcategories").select("*").order("sort_order"),
-        supabase.from("products").select("*").order("sort_order"),
+        auth.session
+          ? supabase.from("products").select("*").order("sort_order")
+          : Promise.resolve({ data: [] as Record<string, unknown>[], error: null }),
       ]);
       if (areas.error) throw areas.error;
       if (subs.error) throw subs.error;
