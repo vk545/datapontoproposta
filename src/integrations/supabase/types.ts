@@ -29,6 +29,7 @@ export type Database = {
           phone: string | null
           state: string | null
         }
+        ComputedFields: never
         Insert: {
           city?: string | null
           cnpj?: string | null
@@ -74,6 +75,7 @@ export type Database = {
           updated_at: string
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           color_institutional?: string
@@ -108,14 +110,14 @@ export type Database = {
         Row: {
           active: boolean
           area_id: string | null
-          benefits: Json
+          benefits: NonNullable<Json>
           billing: string
           code: string
           created_at: string
           default_price: number
           description: string
-          features: Json
-          gallery: Json
+          features: NonNullable<Json>
+          gallery: NonNullable<Json>
           highlight: string
           id: string
           kind: string
@@ -126,17 +128,18 @@ export type Database = {
           tech_note: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           area_id?: string | null
-          benefits?: Json
+          benefits?: NonNullable<Json>
           billing?: string
           code: string
           created_at?: string
           default_price?: number
           description?: string
-          features?: Json
-          gallery?: Json
+          features?: NonNullable<Json>
+          gallery?: NonNullable<Json>
           highlight?: string
           id?: string
           kind?: string
@@ -150,14 +153,14 @@ export type Database = {
         Update: {
           active?: boolean
           area_id?: string | null
-          benefits?: Json
+          benefits?: NonNullable<Json>
           billing?: string
           code?: string
           created_at?: string
           default_price?: number
           description?: string
-          features?: Json
-          gallery?: Json
+          features?: NonNullable<Json>
+          gallery?: NonNullable<Json>
           highlight?: string
           id?: string
           kind?: string
@@ -198,6 +201,7 @@ export type Database = {
           updated_at: string
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string
@@ -233,6 +237,7 @@ export type Database = {
           proposal_id: string
           role_title: string | null
         }
+        ComputedFields: never
         Insert: {
           approved_at?: string
           email?: string | null
@@ -262,11 +267,11 @@ export type Database = {
       proposal_products: {
         Row: {
           area_code: string
-          benefits: Json
+          benefits: NonNullable<Json>
           billing: string
           created_at: string
           description: string
-          features: Json
+          features: NonNullable<Json>
           id: string
           image_url: string | null
           name: string
@@ -278,13 +283,14 @@ export type Database = {
           unit_price: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           area_code?: string
-          benefits?: Json
+          benefits?: NonNullable<Json>
           billing?: string
           created_at?: string
           description?: string
-          features?: Json
+          features?: NonNullable<Json>
           id?: string
           image_url?: string | null
           name?: string
@@ -298,11 +304,11 @@ export type Database = {
         }
         Update: {
           area_code?: string
-          benefits?: Json
+          benefits?: NonNullable<Json>
           billing?: string
           created_at?: string
           description?: string
-          features?: Json
+          features?: NonNullable<Json>
           id?: string
           image_url?: string | null
           name?: string
@@ -345,6 +351,7 @@ export type Database = {
           updated_at: string
           upfront_total: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string
@@ -392,6 +399,7 @@ export type Database = {
           updated_at: string
           why_text: string
         }
+        ComputedFields: never
         Insert: {
           area_code?: string
           area_id?: string | null
@@ -436,30 +444,31 @@ export type Database = {
           id: string
           name: string
           owner_id: string
-          prices: Json
-          products: Json
-          scenarios: Json
-          sections: Json
-          solution_settings: Json
-          solutions: Json
+          prices: NonNullable<Json>
+          products: NonNullable<Json>
+          scenarios: NonNullable<Json>
+          sections: NonNullable<Json>
+          solution_settings: NonNullable<Json>
+          solutions: NonNullable<Json>
           template: string
-          texts: Json
+          texts: NonNullable<Json>
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           area_codes?: string[]
           created_at?: string
           id?: string
           name: string
           owner_id?: string
-          prices?: Json
-          products?: Json
-          scenarios?: Json
-          sections?: Json
-          solution_settings?: Json
-          solutions?: Json
+          prices?: NonNullable<Json>
+          products?: NonNullable<Json>
+          scenarios?: NonNullable<Json>
+          sections?: NonNullable<Json>
+          solution_settings?: NonNullable<Json>
+          solutions?: NonNullable<Json>
           template?: string
-          texts?: Json
+          texts?: NonNullable<Json>
           updated_at?: string
         }
         Update: {
@@ -468,14 +477,14 @@ export type Database = {
           id?: string
           name?: string
           owner_id?: string
-          prices?: Json
-          products?: Json
-          scenarios?: Json
-          sections?: Json
-          solution_settings?: Json
-          solutions?: Json
+          prices?: NonNullable<Json>
+          products?: NonNullable<Json>
+          scenarios?: NonNullable<Json>
+          sections?: NonNullable<Json>
+          solution_settings?: NonNullable<Json>
+          solutions?: NonNullable<Json>
           template?: string
-          texts?: Json
+          texts?: NonNullable<Json>
           updated_at?: string
         }
         Relationships: []
@@ -486,6 +495,7 @@ export type Database = {
           proposal_id: string
           viewed_at: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           proposal_id: string
@@ -510,7 +520,7 @@ export type Database = {
         Row: {
           approved_at: string | null
           area_codes: string[]
-          calculator: Json
+          calculator: NonNullable<Json>
           city: string | null
           client_id: string | null
           cnpj: string | null
@@ -533,13 +543,13 @@ export type Database = {
           number: number
           owner_id: string
           phone: string | null
-          prices: Json
+          prices: NonNullable<Json>
           problem_text: string | null
           public_token: string
           rejected_at: string | null
           rejection_note: string | null
           rejection_reason: string | null
-          sections: Json
+          sections: NonNullable<Json>
           seller_email: string | null
           seller_name: string | null
           seller_phone: string | null
@@ -548,15 +558,16 @@ export type Database = {
           status: string
           system_plan: string
           template: string
-          texts: Json
+          texts: NonNullable<Json>
           updated_at: string
           upfront_total: number
           valid_until: string | null
         }
+        ComputedFields: never
         Insert: {
           approved_at?: string | null
           area_codes?: string[]
-          calculator?: Json
+          calculator?: NonNullable<Json>
           city?: string | null
           client_id?: string | null
           cnpj?: string | null
@@ -579,13 +590,13 @@ export type Database = {
           number?: number
           owner_id?: string
           phone?: string | null
-          prices?: Json
+          prices?: NonNullable<Json>
           problem_text?: string | null
           public_token?: string
           rejected_at?: string | null
           rejection_note?: string | null
           rejection_reason?: string | null
-          sections?: Json
+          sections?: NonNullable<Json>
           seller_email?: string | null
           seller_name?: string | null
           seller_phone?: string | null
@@ -594,7 +605,7 @@ export type Database = {
           status?: string
           system_plan?: string
           template?: string
-          texts?: Json
+          texts?: NonNullable<Json>
           updated_at?: string
           upfront_total?: number
           valid_until?: string | null
@@ -602,7 +613,7 @@ export type Database = {
         Update: {
           approved_at?: string | null
           area_codes?: string[]
-          calculator?: Json
+          calculator?: NonNullable<Json>
           city?: string | null
           client_id?: string | null
           cnpj?: string | null
@@ -625,13 +636,13 @@ export type Database = {
           number?: number
           owner_id?: string
           phone?: string | null
-          prices?: Json
+          prices?: NonNullable<Json>
           problem_text?: string | null
           public_token?: string
           rejected_at?: string | null
           rejection_note?: string | null
           rejection_reason?: string | null
-          sections?: Json
+          sections?: NonNullable<Json>
           seller_email?: string | null
           seller_name?: string | null
           seller_phone?: string | null
@@ -640,7 +651,7 @@ export type Database = {
           status?: string
           system_plan?: string
           template?: string
-          texts?: Json
+          texts?: NonNullable<Json>
           updated_at?: string
           upfront_total?: number
           valid_until?: string | null
@@ -667,6 +678,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           code: string
@@ -703,6 +715,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           area_id: string
@@ -741,6 +754,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
